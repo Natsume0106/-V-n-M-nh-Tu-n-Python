@@ -1,0 +1,7 @@
+# Bài 1: Kiểm tra số chẵn hay lẻ
+so = int(input("Nhập một số nguyên dương: "))
+
+if so % 2 == 0:
+    print("Đây là một số chẵn")
+else:
+    print("Đây là một số lẻ")
