@@ -1,0 +1,8 @@
+# Bài 1: Thêm 'c' vào vị trí số 2 của tuple
+_tuple = ('a', 'b', 'd', 'e')
+_list = list(_tuple)
+_list.insert(2, 'c')
+_new_tuple = tuple(_list)
+
+print(f"Tuple gốc  : {_tuple}")
+print(f"Tuple mới  : {_new_tuple}")

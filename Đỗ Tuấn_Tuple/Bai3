@@ -1,0 +1,12 @@
+# Bài 3: Loại bỏ TRÙNG LẶP, giữ lại 1 phần tử mỗi giá trị (giữ thứ tự)
+_tuple = ('ab', 'b', 'e', 'c', 'd', 'e', 'ab')
+
+_new_list = []
+for x in _tuple:
+    if x not in _new_list:     # chưa có trong list mới thì mới thêm
+        _new_list.append(x)
+
+_new_tuple = tuple(_new_list)
+
+print(f"Tuple gốc  : {_tuple}")
+print(f"Tuple mới  : {_new_tuple}")
