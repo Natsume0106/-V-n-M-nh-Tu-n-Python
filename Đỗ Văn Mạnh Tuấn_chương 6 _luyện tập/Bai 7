@@ -1,0 +1,9 @@
+# Bài 7: Với phần tử trùng lặp chỉ GIỮ LẠI 1
+# Ví dụ: ['abc','xyz','abc','12','ii','12','5a'] → ['abc','xyz','12','ii','5a']
+_list = ['abc', 'xyz', 'abc', '12', 'ii', '12', '5a']
+_new  = []
+for x in _list:
+    if x not in _new:
+        _new.append(x)
+print(f"List gốc : {_list}")
+print(f"List mới : {_new}")

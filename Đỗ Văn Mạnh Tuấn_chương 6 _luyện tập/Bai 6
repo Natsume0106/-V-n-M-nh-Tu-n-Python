@@ -1,0 +1,9 @@
+# Bài 7: Loại bỏ TẤT CẢ phần tử có giá trị giống nhau (giữ những cái duy nhất)
+# Ví dụ: ['abc','xyz','abc','12','ii','12','5a'] → ['xyz','ii','5a']
+_list = ['abc', 'xyz', 'abc', '12', 'ii', '12', '5a']
+_new  = []
+for x in _list:
+    if _list.count(x) == 1:   # chỉ giữ phần tử xuất hiện đúng 1 lần
+        _new.append(x)
+print(f"List gốc : {_list}")
+print(f"List mới : {_new}")
